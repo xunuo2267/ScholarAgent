@@ -1,0 +1,33 @@
+{
+  "kind": "public_pdf_download",
+  "recorded_utc": "2026-12-13T08:45:08.163216+00:00",
+  "model_calls": 0,
+  "papers": [
+    {
+      "slug": "react",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "source_url": "https://arxiv.org/pdf/2210.03629",
+      "landing_url": "https://arxiv.org/abs/2210.03629",
+      "path": "data/demo/react.pdf",
+      "http_attempts": 1,
+      "http_status": 200,
+      "status": "downloaded",
+      "bytes": 633805,
+      "sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+      "seconds": 4.234
+    },
+    {
+      "slug": "plan_and_solve",
+      "title": "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models",
+      "source_url": "https://aclanthology.org/2023.acl-long.147.pdf",
+      "landing_url": "https://aclanthology.org/2023.acl-long.147/",
+      "path": "data/demo/plan_and_solve.pdf",
+      "http_attempts": 1,
+      "http_status": 200,
+      "status": "downloaded",
+      "bytes": 3390326,
+      "sha256": "32015300a65ade88ebef9be64767a6851328af17315006a9aa0e3327ba527477",
+      "seconds": 4.282
+    }
+  ]
+}

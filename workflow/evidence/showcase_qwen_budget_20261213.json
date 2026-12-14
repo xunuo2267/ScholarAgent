@@ -1,0 +1,741 @@
+{
+  "kind": "live_trace_and_separate_offline_brief",
+  "source_run": "data/runs/a8db919811894b3d8a12164f3d42083e",
+  "source_commit": "803253201276a6ceed90d0a9257517169e5f8b0e",
+  "started_utc": "2026-12-13T10:13:01.366963+00:00",
+  "source_sha256": {
+    "index.sqlite": "a0da2fc97931800bf1bbf12c393ebd95bf5c873b44ea4cbfb5cec66ce852bf38",
+    "report.md": "fc15f7904e5dca5f715bfc891f90abe33381635e1f371832e7328ae4339ce11b",
+    "run.json": "d1956e69d87cc70cf9a3e06ee99f73421a74ed00a109691258b6aafb2cf4e313"
+  },
+  "original_unchanged": true,
+  "model": "qwen-flash",
+  "original_status": "token_budget",
+  "pipeline_completed": false,
+  "research_outcome": "partial",
+  "original_report_empty": true,
+  "original_resources": {
+    "model_attempts": 18,
+    "tool_attempts": 14,
+    "http_attempts": 4,
+    "tokens": 44436,
+    "reserved_cny": 0.4400000000000001,
+    "seconds": 138.59399999998277,
+    "reason": "token_budget"
+  },
+  "original_limits": {
+    "model_calls": 24,
+    "tool_calls": 32,
+    "tokens": 40000,
+    "seconds": 420,
+    "cost": 1.2,
+    "model_reserve": 0.02,
+    "tool_reserve": 0.02
+  },
+  "by_phase": {
+    "planning": {
+      "calls": 1,
+      "prompt_tokens": 601,
+      "completion_tokens": 404,
+      "total_tokens": 1005
+    },
+    "task_1": {
+      "calls": 5,
+      "prompt_tokens": 7333,
+      "completion_tokens": 681,
+      "total_tokens": 8014
+    },
+    "task_2": {
+      "calls": 3,
+      "prompt_tokens": 5238,
+      "completion_tokens": 378,
+      "total_tokens": 5616
+    },
+    "task_3": {
+      "calls": 2,
+      "prompt_tokens": 2730,
+      "completion_tokens": 56,
+      "total_tokens": 2786
+    },
+    "task_4": {
+      "calls": 2,
+      "prompt_tokens": 3316,
+      "completion_tokens": 402,
+      "total_tokens": 3718
+    },
+    "showcase_evidence": {
+      "calls": 5,
+      "prompt_tokens": 22137,
+      "completion_tokens": 1160,
+      "total_tokens": 23297
+    }
+  },
+  "models": [
+    {
+      "attempt": 1,
+      "phase": "planning",
+      "finish_reason": "stop",
+      "prompt_tokens": 601,
+      "completion_tokens": 404,
+      "total_tokens": 1005,
+      "cumulative": 1005
+    },
+    {
+      "attempt": 2,
+      "phase": "task_1",
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 836,
+      "completion_tokens": 51,
+      "total_tokens": 887,
+      "cumulative": 1892
+    },
+    {
+      "attempt": 3,
+      "phase": "task_1",
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 1151,
+      "completion_tokens": 42,
+      "total_tokens": 1193,
+      "cumulative": 3085
+    },
+    {
+      "attempt": 4,
+      "phase": "task_1",
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 1457,
+      "completion_tokens": 52,
+      "total_tokens": 1509,
+      "cumulative": 4594
+    },
+    {
+      "attempt": 5,
+      "phase": "task_1",
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 1785,
+      "completion_tokens": 43,
+      "total_tokens": 1828,
+      "cumulative": 6422
+    },
+    {
+      "attempt": 6,
+      "phase": "task_1",
+      "finish_reason": "stop",
+      "prompt_tokens": 2104,
+      "completion_tokens": 493,
+      "total_tokens": 2597,
+      "cumulative": 9019
+    },
+    {
+      "attempt": 7,
+      "phase": "task_2",
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 1421,
+      "completion_tokens": 52,
+      "total_tokens": 1473,
+      "cumulative": 10492
+    },
+    {
+      "attempt": 8,
+      "phase": "task_2",
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 1749,
+      "completion_tokens": 43,
+      "total_tokens": 1792,
+      "cumulative": 12284
+    },
+    {
+      "attempt": 9,
+      "phase": "task_2",
+      "finish_reason": "stop",
+      "prompt_tokens": 2068,
+      "completion_tokens": 283,
+      "total_tokens": 2351,
+      "cumulative": 14635
+    },
+    {
+      "attempt": 10,
+      "phase": "task_3",
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 1336,
+      "completion_tokens": 40,
+      "total_tokens": 1376,
+      "cumulative": 16011
+    },
+    {
+      "attempt": 11,
+      "phase": "task_3",
+      "finish_reason": "stop",
+      "prompt_tokens": 1394,
+      "completion_tokens": 16,
+      "total_tokens": 1410,
+      "cumulative": 17421
+    },
+    {
+      "attempt": 12,
+      "phase": "task_4",
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 1468,
+      "completion_tokens": 41,
+      "total_tokens": 1509,
+      "cumulative": 18930
+    },
+    {
+      "attempt": 13,
+      "phase": "task_4",
+      "finish_reason": "stop",
+      "prompt_tokens": 1848,
+      "completion_tokens": 361,
+      "total_tokens": 2209,
+      "cumulative": 21139
+    },
+    {
+      "attempt": 14,
+      "phase": "showcase_evidence",
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 1972,
+      "completion_tokens": 45,
+      "total_tokens": 2017,
+      "cumulative": 23156
+    },
+    {
+      "attempt": 15,
+      "phase": "showcase_evidence",
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 2581,
+      "completion_tokens": 83,
+      "total_tokens": 2664,
+      "cumulative": 25820
+    },
+    {
+      "attempt": 16,
+      "phase": "showcase_evidence",
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 5360,
+      "completion_tokens": 162,
+      "total_tokens": 5522,
+      "cumulative": 31342
+    },
+    {
+      "attempt": 17,
+      "phase": "showcase_evidence",
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 5882,
+      "completion_tokens": 435,
+      "total_tokens": 6317,
+      "cumulative": 37659
+    },
+    {
+      "attempt": 18,
+      "phase": "showcase_evidence",
+      "finish_reason": "tool_calls",
+      "prompt_tokens": 6342,
+      "completion_tokens": 435,
+      "total_tokens": 6777,
+      "cumulative": 44436
+    }
+  ],
+  "mcp_events": [
+    {
+      "event": "mcp_tools_discovered",
+      "tools": [
+        "lookup_doi",
+        "search_papers",
+        "select_papers"
+      ]
+    },
+    {
+      "event": "mcp_call",
+      "tool": "search_papers",
+      "http_attempts": 1,
+      "ok": true,
+      "mode": "live"
+    },
+    {
+      "event": "mcp_call",
+      "tool": "select_papers",
+      "http_attempts": 0,
+      "ok": true,
+      "mode": "live"
+    },
+    {
+      "event": "mcp_call",
+      "tool": "search_papers",
+      "http_attempts": 1,
+      "ok": true,
+      "mode": "live"
+    },
+    {
+      "event": "mcp_call",
+      "tool": "select_papers",
+      "http_attempts": 0,
+      "ok": true,
+      "mode": "live"
+    },
+    {
+      "event": "mcp_call",
+      "tool": "search_papers",
+      "http_attempts": 0,
+      "ok": true,
+      "mode": "live"
+    },
+    {
+      "event": "mcp_call",
+      "tool": "select_papers",
+      "http_attempts": 0,
+      "ok": true,
+      "mode": "live"
+    },
+    {
+      "event": "mcp_call",
+      "tool": "lookup_doi",
+      "http_attempts": 1,
+      "ok": true,
+      "mode": "live"
+    },
+    {
+      "event": "mcp_call",
+      "tool": "lookup_doi",
+      "http_attempts": 1,
+      "ok": true,
+      "mode": "live"
+    }
+  ],
+  "academic_events": [
+    {
+      "name": "search_papers",
+      "provider": "openalex",
+      "status": "success",
+      "result_count": 1,
+      "cache_hit": false,
+      "normalized_doi": "10.48550/arxiv.2210.03629",
+      "http_status": 200
+    },
+    {
+      "name": "select_papers",
+      "provider": "local",
+      "status": "success",
+      "result_count": 1,
+      "cache_hit": false,
+      "normalized_doi": null,
+      "http_status": null
+    },
+    {
+      "name": "search_papers",
+      "provider": "openalex",
+      "status": "success",
+      "result_count": 1,
+      "cache_hit": false,
+      "normalized_doi": "10.18653/v1/2023.acl-long.147",
+      "http_status": 200
+    },
+    {
+      "name": "select_papers",
+      "provider": "local",
+      "status": "success",
+      "result_count": 1,
+      "cache_hit": false,
+      "normalized_doi": null,
+      "http_status": null
+    },
+    {
+      "name": "search_papers",
+      "provider": "openalex",
+      "status": "success",
+      "result_count": 1,
+      "cache_hit": true,
+      "normalized_doi": "10.18653/v1/2023.acl-long.147",
+      "http_status": null
+    },
+    {
+      "name": "select_papers",
+      "provider": "local",
+      "status": "success",
+      "result_count": 1,
+      "cache_hit": false,
+      "normalized_doi": null,
+      "http_status": null
+    },
+    {
+      "name": "lookup_doi",
+      "provider": "crossref",
+      "status": "not_found",
+      "result_count": 0,
+      "cache_hit": false,
+      "normalized_doi": "10.48550/arxiv.2210.03629",
+      "http_status": 404
+    },
+    {
+      "name": "lookup_doi",
+      "provider": "crossref",
+      "status": "success",
+      "result_count": 1,
+      "cache_hit": false,
+      "normalized_doi": "10.18653/v1/2023.acl-long.147",
+      "http_status": 200
+    }
+  ],
+  "evidence_tools": [
+    {
+      "attempt": 14,
+      "tool": "load_skill",
+      "request_fingerprint": "b06566d50e6312cc421e9b70349edb377886ef79b4bfe2d9f6ef92f4aa81017c",
+      "error": null,
+      "report_accepted": false
+    },
+    {
+      "attempt": 14,
+      "tool": "load_skill",
+      "request_fingerprint": "657331ef0fd29add2d200ed8dad8a699c483b2edac1dedcccc1f29eb12d3678a",
+      "error": null,
+      "report_accepted": false
+    },
+    {
+      "attempt": 15,
+      "tool": "run_skill",
+      "request_fingerprint": "44e70ba7bed3e7c9e4abbb37180b69180f3ef7954af5e78c6ead9598afc280b8",
+      "error": null,
+      "report_accepted": false
+    },
+    {
+      "attempt": 15,
+      "tool": "run_skill",
+      "request_fingerprint": "6261aace153de9bd74a165e7a0c95281b17ff639fb971d6b3b04cd3ce5a8f512",
+      "error": null,
+      "report_accepted": false
+    },
+    {
+      "attempt": 16,
+      "tool": "retrieve_pdf",
+      "request_fingerprint": "53cd7e4789f1fbe3f7106d3799e9974f6c01409d1ed9d342d34e786276288fa1",
+      "error": null,
+      "report_accepted": false
+    },
+    {
+      "attempt": 17,
+      "tool": "submit_report",
+      "request_fingerprint": "92256e4d7bd45ee6cf0a4264bdb30ac9ba9ff9f8ac7a962177d0cf224ae569e2",
+      "error": "quote_not_found_in_cited_chunk",
+      "report_accepted": false
+    }
+  ],
+  "original_inner_stop": "model_error",
+  "skills": [
+    {
+      "event": "skill_trigger",
+      "skill_id": "literature-review"
+    },
+    {
+      "event": "skill_trigger",
+      "skill_id": "technical-comparison"
+    },
+    {
+      "event": "skill_trigger",
+      "skill_id": "literature-review"
+    },
+    {
+      "event": "skill_load",
+      "skill_id": "literature-review",
+      "version": "0.1.0"
+    },
+    {
+      "event": "skill_trigger",
+      "skill_id": "technical-comparison"
+    },
+    {
+      "event": "skill_load",
+      "skill_id": "technical-comparison",
+      "version": "0.1.0"
+    },
+    {
+      "event": "skill_execute",
+      "skill_id": "literature-review"
+    },
+    {
+      "event": "skill_result",
+      "skill_id": "literature-review",
+      "status": "metadata_ready",
+      "result_count": 2
+    },
+    {
+      "event": "skill_execute",
+      "skill_id": "technical-comparison"
+    },
+    {
+      "event": "skill_tool_invocation",
+      "skill_id": "technical-comparison",
+      "status": "success",
+      "tool": "rag.retrieve",
+      "result_count": 2,
+      "document_id": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "event": "skill_tool_invocation",
+      "skill_id": "technical-comparison",
+      "status": "success",
+      "tool": "rag.retrieve",
+      "result_count": 2,
+      "document_id": "32015300a65ade88ebef9be64767a6851328af17315006a9aa0e3327ba527477"
+    },
+    {
+      "event": "skill_tool_invocation",
+      "skill_id": "technical-comparison",
+      "status": "success",
+      "tool": "rag.retrieve",
+      "result_count": 2,
+      "document_id": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "event": "skill_tool_invocation",
+      "skill_id": "technical-comparison",
+      "status": "success",
+      "tool": "rag.retrieve",
+      "result_count": 2,
+      "document_id": "32015300a65ade88ebef9be64767a6851328af17315006a9aa0e3327ba527477"
+    },
+    {
+      "event": "skill_tool_invocation",
+      "skill_id": "technical-comparison",
+      "status": "success",
+      "tool": "rag.retrieve",
+      "result_count": 2,
+      "document_id": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "event": "skill_tool_invocation",
+      "skill_id": "technical-comparison",
+      "status": "success",
+      "tool": "rag.retrieve",
+      "result_count": 2,
+      "document_id": "32015300a65ade88ebef9be64767a6851328af17315006a9aa0e3327ba527477"
+    },
+    {
+      "event": "skill_result",
+      "skill_id": "technical-comparison",
+      "status": "evidence_ready",
+      "result_count": 3
+    }
+  ],
+  "papers": [
+    {
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "authors": [
+        "Shunyu Yao",
+        "Jeffrey W. Zhao",
+        "Dian Yu",
+        "Nan Du",
+        "Izhak Shafran",
+        "Karthik Narasimhan",
+        "Yuan Cao"
+      ],
+      "year": 2023,
+      "doi": "10.48550/arxiv.2210.03629",
+      "access_level": "metadata",
+      "paper_id": "10.48550/arxiv.2210.03629",
+      "selected": true,
+      "verification": {
+        "status": "not_found"
+      },
+      "sources": [
+        {
+          "provider": "openalex",
+          "record_id": "https://openalex.org/W4304195432",
+          "original_doi": "https://doi.org/10.48550/arxiv.2210.03629"
+        }
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2210.03629"
+    },
+    {
+      "title": "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models",
+      "authors": [
+        "Lei Wang",
+        "Wanyu Xu",
+        "Yihuai Lan",
+        "Zhiqiang Hu",
+        "Yunshi Lan",
+        "Roy Ka-Wei Lee",
+        "Ee‐Peng Lim"
+      ],
+      "year": 2023,
+      "doi": "10.18653/v1/2023.acl-long.147",
+      "access_level": "metadata",
+      "paper_id": "10.18653/v1/2023.acl-long.147",
+      "selected": true,
+      "verification": {
+        "status": "verified"
+      },
+      "sources": [
+        {
+          "provider": "openalex",
+          "record_id": "https://openalex.org/W4385570088",
+          "original_doi": "https://doi.org/10.18653/v1/2023.acl-long.147"
+        },
+        {
+          "provider": "crossref",
+          "record_id": "10.18653/v1/2023.acl-long.147",
+          "original_doi": "10.18653/v1/2023.acl-long.147"
+        }
+      ],
+      "url": "https://doi.org/10.18653/v1/2023.acl-long.147"
+    }
+  ],
+  "index_counts": {
+    "documents": 2,
+    "pages": 59,
+    "chunks": 484
+  },
+  "index_fingerprint": "83376b3ae809029e760a54edb6b3c005a3ab44a06fcc1d2724feb7a7387bb3f5",
+  "matrix_rows": [
+    {
+      "dimension": "Method motivation and task decomposition",
+      "handles": [
+        [
+          "E1",
+          "E2"
+        ],
+        [
+          "E3",
+          "E4"
+        ]
+      ]
+    },
+    {
+      "dimension": "Reasoning and action execution procedure",
+      "handles": [
+        [
+          "E2",
+          "E5"
+        ],
+        [
+          "E3",
+          "E6"
+        ]
+      ]
+    },
+    {
+      "dimension": "Reported evaluation and limitations",
+      "handles": [
+        [
+          "E7",
+          "E5"
+        ],
+        [
+          "E3",
+          "E6"
+        ]
+      ]
+    }
+  ],
+  "direct_retrieval_handles": [
+    "E2",
+    "E5"
+  ],
+  "handles": {
+    "3cad8b1943ea7ddbb2acaa6bd61a94adba057a878d93f9fa476ba9c8fd462290": "E1",
+    "33a28c71efb13b57f240fd524807131a807f73f11e338d68a06fcda09a93c84e": "E2",
+    "d45c0d077aae3f762d00ad022d7fe4115ee247ee251b322b17b6e1d49f822092": "E3",
+    "859ace7cf4a4b4a7031da47bb50bcccdd785a33674319054863da3f4f1b88841": "E4",
+    "e2034e2f9442fc9332f64bdb47b2f66c6fe44bc197f8f97463248e10a08ea068": "E5",
+    "e34eed70461e7a9ed9252ef30d1473174b026553e8fcd9b007ec1d8142987265": "E6",
+    "2e1d41285c901c2513b7dfd7da94530223d36b641a822bb0766e89ecb341b5f6": "E7"
+  },
+  "offline_review": {
+    "source": "new manual synthesis from the same run, not the rejected model text",
+    "model_calls": 0,
+    "http_attempts": 0,
+    "index_queries_for_new_retrieval": 0,
+    "validated_skill_excerpt_slots": 12,
+    "distinct_excerpts": 7,
+    "independent_pdf_page_slice_checks": 5,
+    "versions": {
+      "pypdf": "6.21.4",
+      "pydantic": "2.14.4",
+      "mcp": "1.30.0",
+      "onnxruntime": "1.32.0"
+    },
+    "checked_report": {
+      "findings": [
+        {
+          "text": "ReAct 把推理与任务动作交错安排。行动计划可以在执行中调整，动作从外部来源取得的信息又能用于后续推理。",
+          "citations": [
+            {
+              "chunk_id": "33a28c71efb13b57f240fd524807131a807f73f11e338d68a06fcda09a93c84e",
+              "document_id": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+              "page": 2,
+              "source_url": "https://arxiv.org/pdf/2210.03629",
+              "doi": "10.48550/arxiv.2210.03629",
+              "file_sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+              "start": 5416,
+              "end": 5490,
+              "quote": "reasoning traces and actions pertaining to a task in an\ninterleaved manner",
+              "quote_match": "exact",
+              "semantic_support": "not_assessed"
+            },
+            {
+              "chunk_id": "33a28c71efb13b57f240fd524807131a807f73f11e338d68a06fcda09a93c84e",
+              "document_id": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+              "page": 2,
+              "source_url": "https://arxiv.org/pdf/2210.03629",
+              "doi": "10.48550/arxiv.2210.03629",
+              "file_sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+              "start": 5547,
+              "end": 5603,
+              "quote": "create, maintain, and\nadjust high-level plans for acting",
+              "quote_match": "exact",
+              "semantic_support": "not_assessed"
+            },
+            {
+              "chunk_id": "e2034e2f9442fc9332f64bdb47b2f66c6fe44bc197f8f97463248e10a08ea068",
+              "document_id": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+              "page": 1,
+              "source_url": "https://arxiv.org/pdf/2210.03629",
+              "doi": "10.48550/arxiv.2210.03629",
+              "file_sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+              "start": 963,
+              "end": 1053,
+              "quote": "actions allow it to interface with and gather additional information\nfrom external sources",
+              "quote_match": "exact",
+              "semantic_support": "not_assessed"
+            }
+          ]
+        },
+        {
+          "text": "Plan-and-Solve Prompting 先要求模型拟定计划，把整个问题拆分为较小的子任务，再按计划依次求解。原文把这一设计与减少推理步骤遗漏联系起来。",
+          "citations": [
+            {
+              "chunk_id": "d45c0d077aae3f762d00ad022d7fe4115ee247ee251b322b17b6e1d49f822092",
+              "document_id": "32015300a65ade88ebef9be64767a6851328af17315006a9aa0e3327ba527477",
+              "page": 2,
+              "source_url": "https://aclanthology.org/2023.acl-long.147.pdf",
+              "doi": "10.18653/v1/2023.acl-long.147",
+              "file_sha256": "32015300a65ade88ebef9be64767a6851328af17315006a9aa0e3327ba527477",
+              "start": 868,
+              "end": 934,
+              "quote": "missing reasoning steps, we propose Plan-and-\nSolve (PS) Prompting",
+              "quote_match": "exact",
+              "semantic_support": "not_assessed"
+            },
+            {
+              "chunk_id": "d45c0d077aae3f762d00ad022d7fe4115ee247ee251b322b17b6e1d49f822092",
+              "document_id": "32015300a65ade88ebef9be64767a6851328af17315006a9aa0e3327ba527477",
+              "page": 2,
+              "source_url": "https://aclanthology.org/2023.acl-long.147.pdf",
+              "doi": "10.18653/v1/2023.acl-long.147",
+              "file_sha256": "32015300a65ade88ebef9be64767a6851328af17315006a9aa0e3327ba527477",
+              "start": 969,
+              "end": 1100,
+              "quote": "first, devising a plan to divide the entire task\ninto smaller subtasks, and then carrying out the sub-\ntasks according to the plan.",
+              "quote_match": "exact",
+              "semantic_support": "not_assessed"
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        "ReAct 的 arXiv DOI 在本次 Crossref 查询中返回 404，核对缺口保留。",
+        "本次片段支持方法机制对照，不能据此比较统一基准上的优劣，也不能断定 Plan-and-Solve 排除一切外部交互。"
+      ],
+      "citation_validation": "exact_quote_and_source_location_only",
+      "semantic_support": "not_independently_verified"
+    }
+  }
+}

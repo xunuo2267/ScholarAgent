@@ -1,0 +1,12 @@
+{
+  "react": {
+    "doi": "10.48550/arxiv.2210.03629",
+    "version": "arXiv",
+    "reference": "https://arxiv.org/abs/2210.03629"
+  },
+  "plan_and_solve": {
+    "doi": "10.18653/v1/2023.acl-long.147",
+    "version": "ACL 2023",
+    "reference": "https://aclanthology.org/2023.acl-long.147/"
+  }
+}

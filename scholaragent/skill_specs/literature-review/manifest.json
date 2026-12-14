@@ -1,0 +1,6 @@
+{
+  "skill_id": "literature-review",
+  "version": "0.1.0",
+  "description": "Review only selected literature metadata and expose source and DOI verification gaps.",
+  "dimensions": []
+}

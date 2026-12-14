@@ -1,0 +1,195 @@
+{
+  "kind": "anonymous_public_metadata_projection",
+  "started_utc": "2026-12-13T09:11:49.993877+00:00",
+  "by_doi": true,
+  "responses": [
+    {
+      "provider": "openalex",
+      "capture_kind": "public_response_projection",
+      "captured_at": "2026-12-13T09:11:51.808241+00:00",
+      "request": {
+        "method": "GET",
+        "path": "/works/https://doi.org/10.48550/arxiv.2210.03629",
+        "params": {}
+      },
+      "replayable": true,
+      "status": 200,
+      "json": {
+        "id": "https://openalex.org/W4304195432",
+        "doi": "https://doi.org/10.48550/arxiv.2210.03629",
+        "display_name": "ReAct: Synergizing Reasoning and Acting in Language Models",
+        "publication_year": 2023,
+        "authorships": [
+          {
+            "author": {
+              "display_name": "Shunyu Yao"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Jeffrey W. Zhao"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Dian Yu"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Nan Du"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Izhak Shafran"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Karthik Narasimhan"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Yuan Cao"
+            }
+          }
+        ]
+      },
+      "response_json_sha256": "e292a288ad22faaed56e7a9f8a295ba3f8b1ff4f20a9903222d79add274a39a6",
+      "projection_sha256": "221b6427c3d53ce656e0eea01cb3367a015d97c8dd77d9c53594ed6818c6207a"
+    },
+    {
+      "provider": "openalex",
+      "capture_kind": "public_response_projection",
+      "captured_at": "2026-12-13T09:11:53.076069+00:00",
+      "request": {
+        "method": "GET",
+        "path": "/works/https://doi.org/10.18653/v1/2023.acl-long.147",
+        "params": {}
+      },
+      "replayable": true,
+      "status": 200,
+      "json": {
+        "id": "https://openalex.org/W4385570088",
+        "doi": "https://doi.org/10.18653/v1/2023.acl-long.147",
+        "display_name": "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models",
+        "publication_year": 2023,
+        "authorships": [
+          {
+            "author": {
+              "display_name": "Lei Wang"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Wanyu Xu"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Yihuai Lan"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Zhiqiang Hu"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Yunshi Lan"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Roy Ka-Wei Lee"
+            }
+          },
+          {
+            "author": {
+              "display_name": "Ee‐Peng Lim"
+            }
+          }
+        ]
+      },
+      "response_json_sha256": "d48431941f9058a849f86e66ab21891eea000f470ce85ffa95dbdb27c9d7f6c3",
+      "projection_sha256": "247d2508ba43bfd433240c7c8bf8f4cbf1fd44a3a0c42450e0c799ebe71c4b6c"
+    },
+    {
+      "provider": "crossref",
+      "capture_kind": "public_response_projection",
+      "captured_at": "2026-12-13T09:11:54.467748+00:00",
+      "request": {
+        "method": "GET",
+        "path": "/works/10.48550/arxiv.2210.03629",
+        "params": {}
+      },
+      "replayable": true,
+      "status": 404,
+      "json": null,
+      "response_json_sha256": null,
+      "projection_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "provider": "crossref",
+      "capture_kind": "public_response_projection",
+      "captured_at": "2026-12-13T09:11:57.276354+00:00",
+      "request": {
+        "method": "GET",
+        "path": "/works/10.18653/v1/2023.acl-long.147",
+        "params": {}
+      },
+      "replayable": true,
+      "status": 200,
+      "json": {
+        "message": {
+          "DOI": "10.18653/v1/2023.acl-long.147",
+          "title": [
+            "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models"
+          ],
+          "author": [
+            {
+              "given": "Lei",
+              "family": "Wang"
+            },
+            {
+              "given": "Wanyu",
+              "family": "Xu"
+            },
+            {
+              "given": "Yihuai",
+              "family": "Lan"
+            },
+            {
+              "given": "Zhiqiang",
+              "family": "Hu"
+            },
+            {
+              "given": "Yunshi",
+              "family": "Lan"
+            },
+            {
+              "given": "Roy Ka-Wei",
+              "family": "Lee"
+            },
+            {
+              "given": "Ee-Peng",
+              "family": "Lim"
+            }
+          ],
+          "published": {
+            "date-parts": [
+              [
+                2023
+              ]
+            ]
+          }
+        }
+      },
+      "response_json_sha256": "7dc3cf34e320ebf20844489c0aa45cef915128506249239cc1ca30bdd9854109",
+      "projection_sha256": "1f6c1cae31d5a8beb0583aaf6be6527e5f2fbc93ec608fec60aee3519bede754"
+    }
+  ]
+}

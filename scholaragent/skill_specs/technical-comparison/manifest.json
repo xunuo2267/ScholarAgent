@@ -1,0 +1,10 @@
+{
+  "skill_id": "technical-comparison",
+  "version": "0.1.0",
+  "description": "Build a source-located excerpt matrix for comparing methods in authorized PDFs.",
+  "dimensions": [
+    "Method motivation and task decomposition",
+    "Reasoning and action execution procedure",
+    "Reported evaluation and limitations"
+  ]
+}
