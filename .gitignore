@@ -1,0 +1,46 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+credentials*.json
+
+# Source documents, index, derived data and private run records
+data/
+logs/
+exports/
+backups/
+cache/
+models/
+*.sqlite*
+*.db
+*.pdf
+*.onnx
+*.safetensors
+*.log
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Python and editors
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+dist/
+build/
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
